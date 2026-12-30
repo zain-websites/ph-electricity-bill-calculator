@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ph-electricity-bill-calculator.pages.dev/sitemap.xml
